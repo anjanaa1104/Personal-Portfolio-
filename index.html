@@ -38,9 +38,7 @@
 
     <div class="nav-container">
 
-        <a href="#home" class="logo">
-            AS<span>.</span>
-        </a>
+      
 
         <nav class="nav-links">
 
@@ -901,6 +899,54 @@
                     <span>LLM</span>
                     <span>SHAP</span>
                     <span>Streamlit</span>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT: DATASENTRY-4B -->
+
+            <article class="research-card">
+
+                <div class="research-meta">
+                    Open-Weight Model · Adaptive Intelligence Challenge
+                </div>
+
+                <h3>
+                    DataSentry-4B: Fine-Tuned LLM for
+                    Data-Quality Diagnosis
+                </h3>
+
+                <p>
+                    LoRA fine-tune of Qwen3-4B-Base that diagnoses
+                    data-quality faults and recommends remediation
+                    with predicted impact and validation steps.
+                    Training labels are experimentally measured: known
+                    faults were injected, candidate fixes tested in
+                    Pandas, and real before/after quality used as
+                    ground truth. On 220 held-out cases: 70.0%
+                    acceptable fixes vs 36.8% for a rule-based
+                    baseline, and 2.3% harmful fixes vs 31.8%.
+                    Released on
+                    <a href="https://huggingface.co/anjanaa04/datasentry-4b"
+                       target="_blank"
+                       rel="noopener noreferrer">Hugging Face</a>
+                    and
+                    <a href="https://www.kaggle.com/models/anjanaa04/datasentry-4b"
+                       target="_blank"
+                       rel="noopener noreferrer">Kaggle</a>
+                    with a Gradio demo.
+                </p>
+
+                <div class="tags">
+
+                    <span>LoRA</span>
+                    <span>Qwen3-4B</span>
+                    <span>Fine-Tuning</span>
+                    <span>Data Quality</span>
+                    <span>Pandas</span>
+                    <span>Gradio</span>
 
                 </div>
 
